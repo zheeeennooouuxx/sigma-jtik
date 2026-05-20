@@ -1,0 +1,65 @@
+/* DASHBOARD */
+.dashboard {
+    padding: 20px;
+}
+
+/* HEADER */
+.dashboard-header {
+    padding: 20px;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* CARD CONTAINER */
+.card-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* CARD */
+.card {
+    flex: 1;
+    min-width: 200px;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+/* HOVER EFFECT 🔥 */
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* CARD TEXT */
+.card h3 {
+    margin: 0;
+    color: #555;
+    font-size: 16px;
+}
+
+.card h2 {
+    margin: 10px 0 0;
+    font-size: 28px;
+    color: #2c3e50;
+}
+
+/* WARNA BIAR LEBIH HIDUP */
+.card:nth-child(1) {
+    border-left: 5px solid #3498db;
+}
+
+.card:nth-child(2) {
+    border-left: 5px solid #2ecc71;
+}
+
+.card:nth-child(3) {
+    border-left: 5px solid #e74c3c;
+}
+
+.card:nth-child(4) {
+    border-left: 5px solid #f1c40f;
+}

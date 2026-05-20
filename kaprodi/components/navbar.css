@@ -1,0 +1,149 @@
+/* Reset Default Browser Margin */
+body {
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --nav-bg: #ffffff;
+    --nav-text: #1e293b;
+    --nav-accent: #6366f1;
+    --nav-border: #e2e8f0;
+    --nav-height: 70px; /* Tentukan tinggi fix navbar */
+}
+
+.admin-navbar {
+    position: fixed; /* Membuat posisi tetap */
+    top: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    height: var(--nav-height);
+    background: var(--nav-bg);
+    border-bottom: 1px solid var(--nav-border);
+    display: flex;
+    align-items: center;
+    z-index: 9999; /* Pastikan di atas elemen apapun */
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.nav-wrapper {
+    width: 100%;
+    padding: 0 30px; /* Beri padding dalam agar teks tidak mepet layar */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Bagian Kiri */
+.nav-left {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo-badge {
+    background: var(--nav-accent);
+    color: white;
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-weight: 800;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+.logo-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.app-name {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--nav-text);
+}
+
+.panel-tag {
+    font-size: 10px;
+    font-weight: 600;
+    color: #64748b;
+    text-transform: uppercase;
+}
+
+/* Bagian Kanan */
+.nav-right {
+    display: flex;
+    align-items: center;
+}
+
+.user-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.user-avatar {
+    width: 35px;
+    height: 35px;
+    background: #f1f5f9;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--nav-accent);
+    border: 1px solid var(--nav-border);
+}
+
+.user-details {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.2;
+}
+
+.user-name {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.user-role {
+    font-size: 11px;
+    color: #64748b;
+}
+
+.nav-divider {
+    width: 1px;
+    height: 30px;
+    background: var(--nav-border);
+    margin: 0 10px;
+}
+
+.btn-logout {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: #fee2e2;
+    color: #ef4444;
+    text-decoration: none;
+    padding: 8px 15px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn-logout:hover {
+    background: #ef4444;
+    color: white;
+}
+
+/* Spacer untuk mencegah konten tertutup navbar */
+.nav-spacer {
+    height: var(--nav-height);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .app-name, .user-details, .nav-divider {
+        display: none;
+    }
+}
